@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>柏虎的认知笔记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="site-logo" href="index.html" aria-label="返回首页">
+                <span class="logo-mark">白</span>
+                <span>
+                    <strong>柏虎的认知笔记</strong>
+                    <small>见解、知识与行动复盘</small>
+                </span>
+            </a>
+            <nav class="nav" aria-label="主导航">
+                <a href="index.html" class="active">首页</a>
+                <a href="about.html">关于</a>
+                <button class="icon-button" id="themeToggle" type="button" title="切换主题" aria-label="切换主题">☾</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <div class="container intro-grid">
+                <div class="intro-copy">
+                    <p class="eyebrow">Personal Knowledge Base</p>
+                    <h1>把看过的内容，变成自己的判断。</h1>
+                    <p class="lead">这里用来记录课程笔记、阅读心得、思维模型和生活观察。重点不是堆资料，而是写清楚：我理解了什么、它解释了什么、我准备怎么用。</p>
+                </div>
+                <aside class="writing-principles" aria-label="写作原则">
+                    <h2>记录原则</h2>
+                    <ul>
+                        <li><span>01</span> 先写问题，再写答案</li>
+                        <li><span>02</span> 区分事实、解释和判断</li>
+                        <li><span>03</span> 每篇都落到一个行动</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="container toolbar" aria-label="文章筛选">
+            <div class="search-box">
+                <span aria-hidden="true">⌕</span>
+                <input type="search" id="searchInput" placeholder="搜索概念、书名、问题..." autocomplete="off">
+            </div>
+            <div class="category-list">
+                <button class="category-btn active" type="button" data-filter="all">全部</button>
+                <button class="category-btn" type="button" data-filter="thinking">思维模型</button>
+                <button class="category-btn" type="button" data-filter="learning">学习方法</button>
+                <button class="category-btn" type="button" data-filter="practice">思想修炼</button>
+            </div>
+        </section>
+
+        <section class="container posts" id="postsContainer" aria-label="文章列表">
+            <article class="post-card" data-category="practice">
+                <div class="post-meta">
+                    <span>2026-05-03</span>
+                    <span class="post-tag">思想修炼</span>
+                </div>
+                <h2><a href="post-4.html">苦集灭道与思想训练：把痛苦当成可分析的问题</a></h2>
+                <p>从佛教的四圣谛、道家/道教的清静无为，到思想的疾病和训练，整理一套观察念头、修正判断的方法。</p>
+                <a class="read-more" href="post-4.html">阅读全文</a>
+            </article>
+
+            <article class="post-card" data-category="thinking">
+                <div class="post-meta">
+                    <span>2026-05-03</span>
+                    <span class="post-tag">思维模型</span>
+                </div>
+                <h2><a href="post-1.html">自我证实的预言：预期如何把自己变成现实</a></h2>
+                <p>一个判断为什么会反过来塑造行为？这篇笔记用批判性思维的方式拆开“预期、行为、结果、再确认”的循环。</p>
+                <a class="read-more" href="post-1.html">阅读全文</a>
+            </article>
+
+            <article class="post-card" data-category="thinking">
+                <div class="post-meta">
+                    <span>2026-05-03</span>
+                    <span class="post-tag">思维模型</span>
+                </div>
+                <h2><a href="post-2.html">批判性思维笔记：事实、解释与判断</a></h2>
+                <p>很多争论混乱，不是因为观点不同，而是把“发生了什么”和“我怎么解释它”揉在了一起。</p>
+                <a class="read-more" href="post-2.html">阅读全文</a>
+            </article>
+
+            <article class="post-card" data-category="learning">
+                <div class="post-meta">
+                    <span>2026-05-03</span>
+                    <span class="post-tag">学习方法</span>
+                </div>
+                <h2><a href="post-3.html">我的知识记录方法：把输入变成见解</a></h2>
+                <p>给之后写博客用的一套固定模板：概念、例子、反例、我的判断、下一步行动。</p>
+                <a class="read-more" href="post-3.html">阅读全文</a>
+            </article>
+        </section>
+
+        <p class="container empty-state" id="emptyState" hidden>没有找到匹配的文章。</p>
+
+        <section class="container note-template">
+            <h2>以后写每篇笔记，可以沿用这个骨架</h2>
+            <div class="template-grid">
+                <div>
+                    <strong>问题</strong>
+                    <p>我为什么要记录它？它解决哪个真实困惑？</p>
+                </div>
+                <div>
+                    <strong>概念</strong>
+                    <p>用自己的话解释，尽量少抄定义。</p>
+                </div>
+                <div>
+                    <strong>例子</strong>
+                    <p>从学习、工作、关系或决策里找一个场景。</p>
+                </div>
+                <div>
+                    <strong>行动</strong>
+                    <p>这个知识会改变我的哪一个选择？</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 柏虎。持续记录，慢慢校准。</p>
+            <a href="about.html">关于这个博客</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
