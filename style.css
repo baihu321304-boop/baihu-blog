@@ -42,6 +42,7 @@ body {
     line-height: 1.7;
     color: var(--text);
     background: var(--bg);
+    overflow-x: hidden;
 }
 
 a {
@@ -419,6 +420,7 @@ p {
 .article {
     max-width: 780px;
     margin: 0 auto;
+    min-width: 0;
 }
 
 .article-header {
@@ -438,6 +440,7 @@ p {
 
 .article-content {
     font-size: 1.06rem;
+    min-width: 0;
 }
 
 .article-content h2 {
@@ -469,6 +472,37 @@ p {
 
 .article-content blockquote p {
     margin: 0;
+}
+
+.table-scroll {
+    width: 100%;
+    margin: 26px 0;
+    overflow-x: auto;
+}
+
+.article-content table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.article-content th,
+.article-content td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-content th {
+    color: var(--text);
+    background: var(--surface-muted);
+}
+
+.article-content tr:last-child td {
+    border-bottom: 0;
 }
 
 .insight-box {
@@ -578,6 +612,16 @@ p {
 @media (max-width: 540px) {
     .site-logo small {
         display: none;
+    }
+
+    .article-header h1 {
+        font-size: 1.75rem;
+        line-height: 1.28;
+        word-break: break-word;
+    }
+
+    .article-content {
+        font-size: 1rem;
     }
 
     .post-card,
